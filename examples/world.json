@@ -1,0 +1,45 @@
+{
+	"title": "The Bell Tower",
+	"revision": "plan A",
+	"promise": "Rescue the keeper or risk a dangerous climb for the bell.",
+	"start": "After six hours of pursuit, the keeper still stands in full view.",
+	"route": "Dock to refuge or climb into the nest.",
+	"source": "examples/world.json",
+	"actor": "Raptor",
+	"origin": "Nest",
+	"target": "Keeper",
+	"destination": "Refuge",
+	"pursuit": "attacks on sight",
+	"visible": true,
+	"playerStart": "Dock",
+	"change": "Pull chain to release the lift",
+	"links": [
+		{
+			"from": "Nest",
+			"to": "Loft",
+			"before": ["hostile"],
+			"after": ["hostile"]
+		},
+		{
+			"from": "Loft",
+			"to": "Refuge",
+			"before": ["hostile"],
+			"after": [],
+			"reason": "Iron grille drops when the lift leaves. The raptor cannot bend the bars."
+		},
+		{ "from": "Dock", "to": "Nest", "before": ["player"], "after": ["player"] },
+		{
+			"from": "Dock",
+			"to": "Refuge",
+			"before": ["player"],
+			"after": [],
+			"reason": "Lift departs."
+		}
+	],
+	"cue": {
+		"message": "One way only",
+		"shown": 3,
+		"commit": 2,
+		"perceptible": true
+	}
+}
