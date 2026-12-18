@@ -16,19 +16,19 @@
 			"detail": "The hunter pursues the ferryman since dawn, crosses dry ground and attacks on sight."
 		},
 		{
-			"source": "benchmarks/inputs/ferry.md § B",
+			"source": "benchmarks/inputs/ferry.md § B · gate",
 			"kind": "place",
 			"detail": "The gate to the adjacent yard stands open."
 		},
 		{
-			"source": "benchmarks/inputs/ferry.md § B",
+			"source": "benchmarks/inputs/ferry.md § B · exposure",
 			"kind": "state",
 			"detail": "The ferryman remains in plain view.",
 			"amount": 6,
 			"unit": "hours"
 		},
 		{
-			"source": "benchmarks/inputs/ferry.md § B",
+			"source": "benchmarks/inputs/ferry.md § B · lever",
 			"kind": "decision",
 			"detail": "Pulling the lever ends exploration and boards both travellers."
 		},

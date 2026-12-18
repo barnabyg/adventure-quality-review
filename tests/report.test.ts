@@ -36,3 +36,14 @@ test("the full review identifies the port retest and the other findings with cit
 	);
 	assert.match(result, /Protect the direct free escape/);
 });
+
+test("removing exposure withdraws pursuit alone", () => {
+	const result = report(
+		{ ...ferry, evidence: ferry.evidence.filter((f) => f.kind !== "state") },
+		notes,
+	);
+	assert.doesNotMatch(result, /Six hours/);
+	assert.match(result, /CRE-003.01 · Unknown/);
+	assert.match(result, /INF-001.01 · Concern/);
+	assert.match(result, /REW-004.01 · Concern/);
+});
