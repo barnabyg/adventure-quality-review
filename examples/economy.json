@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"title": "Tide levy",
+	"revision": "1",
+	"promise": "First-time salvagers can always get home.",
+	"route": "One market visit followed by the compulsory ferry.",
+	"start": "Compare empty pockets with a salvage windfall and a returning pump owner.",
+	"capabilities": ["economy"],
+	"evidence": [
+		{
+			"source": "Tide levy § market",
+			"kind": "state",
+			"detail": "Original design exercise. Bandages prevent bleeding, the pump drains wrecks and a permanent berth banks next season's catch. The ferry is the sole exit after the last salvage payment. No refunds, income or credit remain."
+		}
+	]
+}
