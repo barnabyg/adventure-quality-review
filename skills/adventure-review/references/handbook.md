@@ -48,6 +48,8 @@ Freeze the player outside. Reconstruct a normal day before arrival and the next 
 
 Draw the route a threat would actually take. Consider reach, sight, hearing, schedules, incentives and barriers. Then break the equilibrium. If the player rings a bell, opens a gate or removes a guard, who notices and what changes?
 
+For each distinct threat on the route, ask why it is here now and what the player can see or infer about its arrival, purpose and response to neighbours. Compare the safest encounter with the hardest one to explain. A pursuit limit can establish safety while leaving the reason for stopping unclear. Separate those judgements and flag uninspected encounters.
+
 Nearby enemies are a question. Evidence of an open route, hostile intent, opportunity and sustained inaction makes a stronger finding. An unexplained exception can be an excellent mystery if the player can recognise the anomaly and pursue it. A worn feeding hatch may explain a truce more effectively than a speech.
 
 ### NAR-001 · Motive and payoff

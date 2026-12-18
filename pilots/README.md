@@ -34,3 +34,5 @@ Before showing the comparison, give each owner the corresponding starting state 
 3. Where would you expect confusion, if anywhere? What observation would change your mind?
 
 Then compare answers with the local findings. Record agreements, missed problems and false alarms with the supporting beat. Keep disagreements open until the intended promise or a fresh observation resolves them.
+
+[Compare independent owner feedback with both reruns](calibration.md). The original reports above remain the baseline.

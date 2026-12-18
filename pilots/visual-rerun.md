@@ -1,0 +1,17 @@
+# The Hollow Vault · Who put the guards on the bridge?
+
+[Calibration](calibration.md) · Designer spoilers. Start both fresh visits as in the [visual pilot](visual.md), save the spare marks and take the free flask. Extend the first sword lesson through the first crossing. Compare the published [route instructions](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/docs/routes.md#L11-L15) with the placement rules. This is a prediction from plans and source. No new frames or play observations.
+
+## CRE-003/01 · Defenders selected by past lessons
+
+**Concern · major potential impact · medium confidence.** After opening the mural and fighting the bell hound, take the stairs. Another hound hunts among the broken tablets. Instead, on a fresh visit, meet the sentinel in the armoury and the wisp in the chapel, then look down from the overlook. A wisp now covers a sentinel on the crossing. The [first approach](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/Source/HollowVault/VaultRoutes.cpp#L380-L408) selects defenders by enemy introductions. This explains why the player can practise a response before facing a pair. It leaves open why these creatures belong together at this bridge or how the player's earlier fights brought them here. The player sees one party per visit. Nothing here demonstrates an enemy appearing in view.
+
+**First test.** Capture both approaches before the first attack. Look for a shared duty, tracks or a signal from the side rooms. A burial crossing may already read as a guarded boundary. Ask after the encounter what each defender was protecting and which detail suggested it. If both routes already give a credible answer, retire the concern there. Otherwise try repeating a ward from the training rooms on the broken tablets and the defenders. It risks revealing the ambush. Check that newcomers still meet the hound alone on the direct path and can recognise both threats from above on the detour.
+
+## CRE-003 · What protects the camp?
+
+**Supported before opening, unknown after.** Keep the [original evidence](visual.md#cre-003--can-runa-survive-beside-the-cistern) for Runa's injured arm, expected help and intervening slab. The estimated 32.8 m separation is between starting positions for this pair only. After opening, the pursuit rule explains a reset. Why the hound stays by the bell and how Runa knows she can remain are unresolved. A territorial guardian is possible. The [attack cues](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/docs/hound.md#L9-L11) help a player dodge but say little about that history.
+
+Repeat the retreat to the fire while the hound lives. Record any warning from Runa, the visible boundary and the reason a newcomer gives for stopping there. If only the reset is evident, try a matching ward at the bell and test whether that explains both posts without spoiling the mural. Other inhabitants, sustained survival and the owner's particular pair remain unverified.
+
+**Opening recheck.** The forged sword remains available on both purchase paths. Six marks still buy armour materials and eight buy a dose beyond the free one. Retain local AGY-001, REW-004 and ECO-001. INF-001/01 remains unverified until someone captures the view before payment. For adventure credibility, test the crossing before moving the sign. Later story payoff and recall remain unknown at this stopping point.
