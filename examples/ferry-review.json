@@ -1,0 +1,48 @@
+{
+	"title": "The Last Ferry",
+	"revision": "scene 1",
+	"notes": [
+		{
+			"id": "CRE-003/01",
+			"requires": ["map"],
+			"sources": [
+				"benchmarks/inputs/ferry.md § A",
+				"benchmarks/inputs/ferry.md § B"
+			],
+			"text": "Concern · major, high confidence. Six hours of exposure contradict pursuit and may make C look safe. Show a pact if one exists. Otherwise cut a channel and show the hunter balking at water. This limits movement. Before C ask why it waits, then check the boom never bridges the gap and the dry yard detour still risks combat."
+		},
+		{
+			"id": "INF-001/01",
+			"requires": ["camera"],
+			"sources": [
+				"benchmarks/inputs/ferry.md § B",
+				"benchmarks/inputs/ferry.md § Presentation"
+			],
+			"text": "Concern · major, medium confidence. Text gives the function before commitment but leaves finality unclear. A visual player might turn, yet the close-up comes too late. Move the plate into approach view at some cost to discovery. First test both entrances without hints. Before pulling ask what happens and whether return is possible. Preserve the option to leave."
+		},
+		{
+			"id": "REW-004/01",
+			"requires": ["fares"],
+			"sources": [
+				"benchmarks/inputs/ferry.md § B",
+				"benchmarks/inputs/ferry.md § C"
+			],
+			"text": "Concern · minor, high confidence. Even a new rescuer gains no access from the pass. Another sailing might justify it. Show that destination at the cost of surprise. Try with and without an existing pass and verify a distinct use while keeping the direct rescue free."
+		},
+		{
+			"id": "ECO-001",
+			"requires": [],
+			"sources": ["benchmarks/inputs/ferry.md § C"],
+			"text": "Unknown. Check what 100 crowns buys at port, when shops open and whether the purse survives."
+		},
+		{
+			"id": "AGY-001",
+			"requires": ["map", "fares"],
+			"sources": [
+				"benchmarks/inputs/ferry.md § B",
+				"benchmarks/inputs/ferry.md § C"
+			],
+			"text": "Supported. Protect the direct free escape and optional yard risk."
+		}
+	]
+}
