@@ -15,6 +15,23 @@ Choose a review depth appropriate to the material.
 | Playable build | Do cues, actions and consequences agree? | How other players interpret them |
 | Play records | Where do expectations and outcomes diverge? | Whether the pattern holds for other audiences |
 
+### Choose checks by the decision at stake
+
+| When the design depends on… | Use |
+| --- | --- |
+| A threat sharing space with people or valuables | CRE-003 |
+| An actor's motive or a reveal that changes its meaning | NAR-001 |
+| A clue available before commitment | INF-001 |
+| A particular feeling or memorable moment | ENG-001 |
+| A choice between tactics or outcomes | AGY-001 |
+| Finding a destination or an optional lead | EXP-001 |
+| The order and spacing of demands and relief | PAC-001 |
+| Learning from a mistake | CHL-001 |
+| Returning with prior knowledge | REP-001 |
+| A prize justifying extra exposure | REW-004 |
+| Trading a scarce resource | ECO-001 |
+| Improvements across encounters | PRO-001 |
+
 ### Make a route sheet
 
 Sketch places and connections, including who can pass, what carries through them and how that changes. Add actors, motives, resources, obstacles and consequences. A location can be a conversation or a stretch of open ground. Use the game's own units.
@@ -109,7 +126,9 @@ Compare the novice, specialist and well-equipped veteran. Does the reward change
 
 ## Close the loop
 
-Use the [report](report.md) to prioritise decisions. Separate facts, predictions and observations. Before changing a scene, name the strongest alternative explanation and one effective feature that the fix must preserve.
+To finish on paper, name the revision and the evidence you saw. Mark each selected check Supported, Concern or Unknown. Use Outside scope when a question does not apply. Keep observations separate from predictions. Protect one success and give the highest priority concern a stable local ID such as CRE-003/01. Cite the beat, explain who is affected and weigh the strongest competing explanation. Record severity and confidence separately. Propose one change and its cost. Write down the starting state, action and result that would retire the concern, then check what must still work on the other route. Carry the ID forward even if the retest is inconclusive.
+
+For longer reviews use the [report](report.md) to prioritise decisions.
 
 In a fresh playtest, observe before explaining. At a natural pause ask “What do you expect will happen?” Afterwards ask what stood out, where attention drifted, what felt unfair, when the player felt clever and what they would try next. Record spontaneous recollections separately from prompted replies. Compare with your predictions, including misses. Revise a criterion if it repeatedly condemns experiences the intended players value.
 
