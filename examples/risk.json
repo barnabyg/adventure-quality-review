@@ -1,0 +1,21 @@
+{
+	"title": "Flood watch",
+	"revision": "1",
+	"version": 1,
+	"promise": "A careful courier can reach the archive without fighting.",
+	"start": "Same courier at the watch hut with a hooked cane, no key except in Owned.",
+	"route": "Walk past, raid the guard desk or hook its key through a grille. Try the archive then return home.",
+	"capabilities": ["module"],
+	"evidence": [
+		{
+			"source": "hut",
+			"kind": "decision",
+			"detail": "The guard threatens intruders. A brass ring hangs in reach through the grille. The gate and the pursuit warning are visible from here."
+		},
+		{
+			"source": "ring",
+			"kind": "reward",
+			"detail": "Archive key engraved with the founder's name."
+		}
+	]
+}

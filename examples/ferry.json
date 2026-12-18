@@ -1,0 +1,48 @@
+{
+	"version": 1,
+	"title": "The Last Ferry",
+	"revision": "scene 1",
+	"promise": "A tense rescue with a satisfying nonviolent solution for first-time players.",
+	"route": "A → B → ferry vs A → B → C → B → ferry",
+	"start": "One detour before the third bell. Compare first visit and returning pass holder.",
+	"capabilities": ["map", "camera", "fares"],
+	"gaps": [
+		"No port stock, prices or purse persistence. No playable build or observations."
+	],
+	"evidence": [
+		{
+			"source": "benchmarks/inputs/ferry.md § A",
+			"kind": "actor",
+			"detail": "The hunter pursues the ferryman since dawn, crosses dry ground and attacks on sight."
+		},
+		{
+			"source": "benchmarks/inputs/ferry.md § B · gate",
+			"kind": "place",
+			"detail": "The gate to the adjacent yard stands open."
+		},
+		{
+			"source": "benchmarks/inputs/ferry.md § B · exposure",
+			"kind": "state",
+			"detail": "The ferryman remains in plain view.",
+			"amount": 6,
+			"unit": "hours"
+		},
+		{
+			"source": "benchmarks/inputs/ferry.md § B · lever",
+			"kind": "decision",
+			"detail": "Pulling the lever ends exploration and boards both travellers."
+		},
+		{
+			"source": "benchmarks/inputs/ferry.md § Presentation",
+			"kind": "knowledge",
+			"detail": "The plate explains the lever on text entry. The visual approach faces away from it until a post-pull close-up."
+		},
+		{
+			"source": "benchmarks/inputs/ferry.md § C",
+			"kind": "reward",
+			"detail": "The locked chest in the dangerous yard contains a pass and cash. Rescuers travel free.",
+			"amount": 100,
+			"unit": "crowns"
+		}
+	]
+}

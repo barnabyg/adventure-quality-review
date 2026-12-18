@@ -1,0 +1,22 @@
+{
+	"name": "adventure-quality-review",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=24.12"
+	},
+	"scripts": {
+		"report": "node src/report.ts",
+		"test": "node tests/run.ts",
+		"verify": "biome format . && biome lint --error-on-warnings . && tsc && npm test && npm ls && npm audit && secretlint \"**/*\""
+	},
+	"dependencies": {
+		"zod": "4.6.7"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.11",
+		"@types/node": "24.19.5",
+		"secretlint": "14.1.0",
+		"typescript": "7.1.2"
+	}
+}

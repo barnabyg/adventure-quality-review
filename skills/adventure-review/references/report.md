@@ -8,7 +8,7 @@ Name the adventure, revision, audience, intended experience and review question.
 
 ## Evidence and coverage
 
-List what was inspected, including routes, starting resources and prior knowledge. Identify missing material that could change the conclusion. Separate observed play, authored facts, model outputs and editorial predictions.
+List what was inspected, including routes, starting resources and prior knowledge. Identify missing material that could change the conclusion. Separate authored facts, model outputs, editorial predictions and any supplied observations or owner feedback. Note missing route or revision details.
 
 | Criterion | Assessment | Evidence and route | Open question |
 | --- | --- | --- | --- |
@@ -25,10 +25,10 @@ Use a persistent local identifier such as CRE-003/01. Keep it across revisions. 
 - **Impact** — Name the affected route, the intended decision and what goes wrong.
 - **Alternative explanation** — Identify any plausible intentional reading and what would distinguish it.
 - **Change** — Offer the smallest useful intervention, its cost and what to preserve.
-- **Retest** — Specify a starting state, action and observable expected result. Include a nearby regression risk.
+- **Retest** — Record a starting state and action. Predict a result and what would refute it. Compare the baseline against one labelled variant, keeping other conditions fixed. Report what changed and what stayed true on a neighbouring route.
 
 Use **blocking** for a demonstrated failure of a required outcome, **major** for a substantial loss of intended experience, and **minor** for local friction. Confidence is independent. Use **high** for direct evidence, **medium** for a supported inference and **low** for a hypothesis needing a test. Route unsupported suspicions to open questions.
 
 ## Follow-up
 
-Name the first uncertainty to test. Record player behaviour and comments separately. On revision mark findings resolved, persistent or unverified and give the evidence. Avoid a combined quality score.
+Finish with the decision the evidence supports today. Keep unobserved reactions unknown. If feedback exists, record agreements, conflicts and changes in priority. On revision mark findings resolved, persistent or unverified and give the evidence. Avoid a combined quality score.

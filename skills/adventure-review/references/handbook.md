@@ -4,7 +4,7 @@ A good starting question for a designer is *What do I hope someone will tell a f
 
 ## Start with a promise
 
-Write one sentence describing the audience, the experience and a constraint. For example, “A first-time player should feel clever for rescuing a stranger without fighting, even if they miss the optional journal.” Name a failure signal. If every tester wins by exhausting the interaction list and nobody can explain the rescue, the design needs another look.
+Write one sentence describing the audience, the experience and a constraint. For example, “A first-time player should feel clever for rescuing a stranger without fighting, even if they miss the optional journal.” Name a failure signal. If exhausting the interaction list gives the same rescue as deduction at no extra cost, the design needs another look.
 
 Choose a review depth appropriate to the material.
 
@@ -14,6 +14,23 @@ Choose a review depth appropriate to the material.
 | Map and scene plan | Can actors coexist and players discover the intended options? | What the presentation communicates |
 | Playable build | Do cues, actions and consequences agree? | How other players interpret them |
 | Play records | Where do expectations and outcomes diverge? | Whether the pattern holds for other audiences |
+
+### Choose checks by the decision at stake
+
+| When the design depends on… | Use |
+| --- | --- |
+| A threat sharing space with people or valuables | CRE-003 |
+| An actor's motive or a reveal that changes its meaning | NAR-001 |
+| A clue available before commitment | INF-001 |
+| A particular feeling or memorable moment | ENG-001 |
+| A choice between tactics or outcomes | AGY-001 |
+| Finding a destination or an optional lead | EXP-001 |
+| The order and spacing of demands and relief | PAC-001 |
+| Learning from a mistake | CHL-001 |
+| Returning with prior knowledge | REP-001 |
+| A prize justifying extra exposure | REW-004 |
+| Trading a scarce resource | ECO-001 |
+| Improvements across encounters | PRO-001 |
 
 ### Make a route sheet
 
@@ -30,6 +47,8 @@ Review once from the player's perspective, then again with the full design. A se
 Freeze the player outside. Reconstruct a normal day before arrival and the next day without intervention. Adjust the interval for the fiction. Trace how each vulnerable inhabitant arrived, survives, obtains necessities and could leave. Check who benefits from the current arrangement. Apply the same test to valuables. Who accumulated them, protected them and failed to take them away?
 
 Draw the route a threat would actually take. Consider reach, sight, hearing, schedules, incentives and barriers. Then break the equilibrium. If the player rings a bell, opens a gate or removes a guard, who notices and what changes?
+
+For each distinct threat on the route, ask why it is here now and what the player can see or infer about its arrival, purpose and response to neighbours. Compare the safest encounter with the hardest one to explain. A pursuit limit can establish safety while leaving the reason for stopping unclear. Separate those judgements and flag uninspected encounters.
 
 Nearby enemies are a question. Evidence of an open route, hostile intent, opportunity and sustained inaction makes a stronger finding. An unexplained exception can be an excellent mystery if the player can recognise the anomaly and pursue it. A worn feeding hatch may explain a truce more effectively than a speech.
 
@@ -49,14 +68,14 @@ Test the medium. In prose, reveal the relevant fact before the action prompt. In
 
 Select the experiences that suit the promise. Design the player contribution as carefully as the event.
 
-| Experience | Design move | Playtest signal to look for |
+| Experience | Design move | Check on the route |
 | --- | --- | --- |
-| Surprise | Establish an expectation, then reverse it fairly | A player reinterprets an earlier clue |
-| Humour | Let a character pursue an absurd but consistent priority | A player chooses to revisit or retell the exchange |
-| Ingenuity | Supply facts that can be combined in a new way | A player predicts the result before acting |
-| Attachment | Let someone respond to a small kindness later | A player voluntarily incurs a cost for them |
-| Wonder | Offer a striking discovery with room to investigate | A player pauses to explore beyond the objective |
-| Mastery | Reuse a learned skill under changed conditions | A player adapts without another tutorial |
+| Surprise | Establish an expectation, then reverse it fairly | Does an earlier clue support the new reading? |
+| Humour | Let a character pursue an absurd but consistent priority | Does the priority disrupt a familiar exchange? |
+| Ingenuity | Supply facts that can be combined in a new way | Do the clues precede the decision? |
+| Attachment | Let someone respond to a small kindness later | Does the later response depend on the kindness? |
+| Wonder | Offer a striking discovery with room to investigate | Can a detour reveal more? |
+| Mastery | Reuse a learned skill under changed conditions | Does the earlier lesson still help? |
 
 For comparison within one design, mark an intended opportunity **0** if absent on the route, **1** if present but easy to miss or automatic, **2** if clearly set up with a meaningful payoff, **3** if it also changes later play or interpretation. Cite the beat. Use unknown when coverage is missing. A perfect one-line joke may need no lasting consequence. Never sum these marks into a fun score or treat a behaviour as proof of a feeling.
 
@@ -109,8 +128,12 @@ Compare the novice, specialist and well-equipped veteran. Does the reward change
 
 ## Close the loop
 
-Use the [report](report.md) to prioritise decisions. Separate facts, predictions and observations. Before changing a scene, name the strongest alternative explanation and one effective feature that the fix must preserve.
+To finish on paper, name the revision and the evidence you saw. Mark each selected check Supported, Concern or Unknown. Use Outside scope when a question does not apply. Keep observations separate from predictions. Protect one success and give the highest priority concern a stable local ID such as CRE-003/01. Cite the beat, explain who is affected and weigh the strongest competing explanation. Record severity and confidence separately. Propose one change and its cost. Write down the starting state, action and result that would retire the concern, then check what must still work on the other route. Carry the ID forward even if the retest is inconclusive.
 
-In a fresh playtest, observe before explaining. At a natural pause ask “What do you expect will happen?” Afterwards ask what stood out, where attention drifted, what felt unfair, when the player felt clever and what they would try next. Record spontaneous recollections separately from prompted replies. Compare with your predictions, including misses. Revise a criterion if it repeatedly condemns experiences the intended players value.
+For longer reviews use the [report](report.md) to prioritise decisions.
+
+Write a prediction and a counterexample before changing the scene on paper. Change one detail, label the variant and trace both versions from the same state. Include failure or refusal. Check the protected choice on a neighbouring route. A warning moved earlier can establish an opportunity to notice. Whether anyone understood it remains unknown.
+
+If owner feedback or play records are supplied, compare them with the original prediction. Keep impressions, spontaneous remarks, prompted replies and actions separate. Record any mismatch in route or revision. A miss can change priorities even when the cause is uncertain. Narrow a criterion that overstates the evidence and rerun the same cases. Finish with an advisory decision using what is available.
 
 [Worked example — The Last Ferry](ferry.md)

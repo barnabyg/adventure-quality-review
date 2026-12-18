@@ -28,20 +28,28 @@ What changes if a returning player already has a pass? Which conclusions would r
 
 Run a narrow channel through the open gate and show the hunter pacing at the water's edge. Establish that it cannot cross water. Keep a dry approach to C from A so the danger remains. Check the route back with the chest. If a hidden pact already explains the stalemate, surface a sign of it instead.
 
-**Retest** — Before entering C, ask why the hunter waits and which approach seems dangerous. Check that lowering the boom cannot accidentally bridge the channel.
+**Retest** — Trace pursuit to B over the six hours, then check that the hunter can still reach the dry approach to C. Check that lowering the boom cannot accidentally bridge the channel.
 
 ### INF-001/01 · The visual cue may arrive too late
 
 **Major, medium confidence.** The fixed close-up explains the lever after commitment. A player might turn around and read the plate earlier. The plan does not establish legibility or camera freedom.
 
-Move the inscription onto the lever handle or frame it during the approach. Preserve the option to walk away. Test from both entrances before activation. Ask what the lever will do and whether the player expects to return. The text version already supplies the function but leaves the finality unclear.
+Move the inscription onto the lever handle or frame it during the approach. Preserve the option to walk away. Test from both entrances before activation. List what the approach reveals about boarding and return. The text version already supplies the function but leaves the finality unclear.
 
 ### REW-004/01 · A pass for a free crossing
 
 **Minor, high confidence for this trip.** Rescuers pay no fare. Even a first-time visitor gains no extra access here. A returning pass holder may face the same problem later. The chest's total value remains uncertain.
 
-Consider a visible chart advertising a second destination served by the pass. Test a player who owns one already. Let them give the spare to another traveller if the game supports that consequence. Preserve the free rescue.
+Consider a visible chart advertising a second destination served by the pass. Repeat the route with a pass already in hand. Let them give the spare to another traveller if the game supports that consequence. Preserve the free rescue.
 
 **ECO-001 remains unknown.** Check what 100 crowns buys at the next port, when shops open and whether the purse persists. A useful purchase could justify the detour on its own.
 
-**First playtest** — Let a newcomer enter B without hints. Record whether they inspect the plate, what they predict and whether they leave for C. Ask afterwards what made the rescue feel earned. A successful escape alone cannot establish that the puzzle worked.
+### INF-001/01 · One paper revision
+
+Change only the inscription by adding “Both board immediately. No return.” Predict that this fixes the missing consequence for the direct text route. A warning delivered after pulling would fail that check.
+
+- **A → B in text, resolved for wording.** The entry description now gives the consequence before activation. C remains available if the player waits. Pulling immediately still rescues both for free.
+- **A → B in the visual plan, persistent timing risk.** The camera still faces away. A longer inscription cannot bring the close-up forward.
+- **C → B, unverified visual approach.** No return angle is specified. The yard still costs a detour and risks combat.
+
+The wording gives up some surprise. Whether anyone notices it or feels clever remains unknown.

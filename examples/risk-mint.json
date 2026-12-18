@@ -1,0 +1,36 @@
+{
+	"title": "Last Shift at Cinder Mint",
+	"revision": "module sha256 250736905bf26a4b527f061b7a325bed61fbe1ee2ff3a6bfafd4620de82625ab",
+	"mode": "passage",
+	"sources": [
+		"adventures/5e/last-shift-at-cinder-mint.json#guard-docket",
+		"adventures/5e/last-shift-at-cinder-mint.json#sample-cases",
+		"adventures/5e/last-shift-at-cinder-mint.json#store-guards",
+		"adventures/5e/last-shift-at-cinder-mint.json#wax-press"
+	],
+	"rewards": [
+		"adventures/5e/last-shift-at-cinder-mint.json#guild-chain",
+		"adventures/5e/last-shift-at-cinder-mint.json#bonded-gold"
+	],
+	"policy": "Walk past or break the seal and take both prizes on victory. Ignore the basket, attempt the test strike. Assume no intervening danger.",
+	"settle": "proof obtained",
+	"knowledge": "the case contents",
+	"cases": [
+		{
+			"raidDefeat": true,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		}
+	]
+}
