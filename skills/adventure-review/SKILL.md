@@ -9,6 +9,8 @@ Use the [handbook](references/handbook.md) for the review method and stable crit
 - **Review** — Read the adventure independently before consulting author justifications when practical. Follow a plausible route using only knowledge available at each decision. Compare an alternative if one exists. Then inspect hidden logic or author notes to check your interpretation. Scope a pitch review to what the pitch can establish.
 - **Revision** — Compare the baseline with one controlled change. Keep supplied owner impressions, recorded actions and predictions separate. Revisit prior findings by ID, replay the relevant reasoning on changed routes and identify regressions. Distinguish a change in the design from confirmation in play.
 
+For whole-adventure design or review, [fit narrative depth to the journey](references/narrative-depth.md). Start with scale, then compare the shortest plausible success, ordinary play and thorough investigation. Recommend what to keep, combine, move or cut and explain any departure from the guide. Never use the ranges as quotas or infer a typical route from map size alone.
+
 For an adventure review, trace the opening stake through a player's decision to the ending. What might they retell about what they did and why it mattered? Repeat without optional highlights. Name any break in that thread (NAR-001, ENG-001) or identify the missing evidence. Where inhabitants share a route with threats, include CRE-003 across that route. Keep a requested scene review local and state what it leaves open.
 
 Finish with a route check using the available material. Label any invented variant, keep the starting state fixed and check a neighbouring route. Leave unobserved player reactions unknown. Do not plan recruitment or require new sessions.
