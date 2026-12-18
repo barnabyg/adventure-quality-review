@@ -4,6 +4,8 @@ A design handbook and Codex skill for reviewing adventures in tabletop games, te
 
 **[Read the handbook](skills/adventure-review/references/handbook.md)** · [Try a worked review](skills/adventure-review/references/ferry.md) · [Use the report template](skills/adventure-review/references/report.md)
 
+[Repeat the installed skill trial](validation/skill.md) with The Last Ferry.
+
 ## A five-minute review
 
 Pick a dangerous detour. What can a player see before committing? What happens if they walk away? Suppose they already own the prize. Does the detour still have a purpose? The answers often reveal a missing clue, an accidental shortcut or a deliberate opportunity for a clever player.
