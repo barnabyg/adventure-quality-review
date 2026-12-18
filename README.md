@@ -18,6 +18,8 @@ Read [Night Shift](examples/night-shift.md) through the player material. Use the
 
 Use the [paper benchmarks](benchmarks/README.md) to assess a finished report against separate expectations.
 
+[Compare the text and visual RPG pilots](pilots/README.md) to see what a player can know before committing to a choice.
+
 ## Use with Codex
 
 The [skill directory](skills/adventure-review) includes the complete handbook. From the root of a clone, install a local copy with PowerShell 7. This stops if a copy already exists.
