@@ -16,3 +16,4 @@ These are original paper scenarios. The ferry prompt reproduces the scene from t
 | [Salt port](inputs/port.md) | What can a traveller afford and reach? |
 | [Glass lift](inputs/evidence.md) | How should a prediction change after one visit? |
 | [Lock hospital](inputs/revision.md) | What changed since the previous report? |
+| [Salt light](inputs/depth.md) | How much story reaches the keeper before the lens choice? |

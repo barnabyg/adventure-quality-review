@@ -16,6 +16,10 @@ List what was inspected, including routes, starting resources and prior knowledg
 
 Supported means the inspected evidence serves the stated purpose. Unknown means evidence is insufficient. Outside scope means the criterion does not apply to this question. Omit irrelevant rows. Never turn missing evidence into a failing grade.
 
+### Narrative depth for a whole adventure
+
+Use the [worksheet](narrative-depth.md). Record the total size and unit, then the shortest successful, ordinary and thorough routes. Mark estimated or unknown lengths. Count principal characters, distinct revelations, consequential decisions and endings. Name the first overload or gap, or explain why the story fits. Show which facts survive skipping optional material, what you would change and how to recheck the shortest route and one alternative.
+
 ## Findings in priority order
 
 Use a persistent local identifier such as CRE-003/01. Keep it across revisions. Combine symptoms with one cause.

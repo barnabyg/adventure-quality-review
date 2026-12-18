@@ -15,6 +15,10 @@ Choose a review depth appropriate to the material.
 | Playable build | Do cues, actions and consequences agree? | How other players interpret them |
 | Play records | Where do expectations and outcomes diverge? | Whether the pattern holds for other audiences |
 
+### Fit the story to the journey
+
+Use the [narrative depth guide and worksheet](narrative-depth.md) at the pitch and again once the routes are known. Compare how many motives and discoveries the player must carry before having a chance to act. Recheck NAR-001, INF-001, AGY-001 and PAC-001 after simplifying the story. A short route can carry the stakes while a detour rewards curiosity.
+
 ### Choose checks by the decision at stake
 
 | When the design depends on… | Use |

@@ -12,6 +12,8 @@ Pick a dangerous detour. What can a player see before committing? What happens i
 
 The handbook gives twelve ways to examine an adventure. Use the ones that matter to the intended experience. A quiet mystery can succeed without combat, jokes or repeat play.
 
+Use [Fit narrative depth to the journey](skills/adventure-review/references/narrative-depth.md) to size a story, compare short and thorough routes and decide which discoveries to keep optional. The worked example reduces eight revelations to four.
+
 ## Try a paper review
 
 Read [Night Shift](examples/night-shift.md) through the player material. Use the handbook to trace two routes before opening the designer notes. What does each worker teach you about the danger? Check your assumptions against the notes, recommend one change and write a retest. Then compare with the [manual review and first-edition assessment](examples/night-shift-review.md).
