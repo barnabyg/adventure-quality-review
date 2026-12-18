@@ -13,6 +13,8 @@ For whole-adventure design or review, [fit narrative depth to the journey](refer
 
 For an adventure review, trace the opening stake through a player's decision to the ending. What might they retell about what they did and why it mattered? Repeat without optional highlights. Name any break in that thread (NAR-001, ENG-001) or identify the missing evidence. Where inhabitants share a route with threats, include CRE-003 across that route. Keep a requested scene review local and state what it leaves open.
 
+When a decision relies on earlier knowledge, apply the [memory and progress check](references/handbook.md#memory-and-progress). Revisit after a distraction without rereading author notes. Separate knowing the job is done, recognising a revelation and deciding what to do about it.
+
 Finish with a route check using the available material. Label any invented variant, keep the starting state fixed and check a neighbouring route. Leave unobserved player reactions unknown. Do not plan recruitment or require new sessions.
 
 For full reviews use the [report template](references/report.md). For narrow questions give the relevant findings directly. The [ferry example](references/ferry.md) illustrates how a medium or starting state changes the verdict.
