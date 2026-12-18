@@ -37,6 +37,14 @@ Start each pass on the road with 10 marks, an empty pack, untouched stock and no
 
 If the board drops out of view and direct walkers miss the option, angle a second face of the existing sign towards the forge. This costs visual space near the anvil landmark. Repeat both approaches and check that the smith is still easy to find and a tonic-first buyer still leaves with a sword. Keep the camp discovery a surprise.
 
+## CRE-003 · Can Runa survive beside the cistern?
+
+**Supported for the wait at the fire.** On either route [Runa’s account](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/Source/HollowVault/VaultSpeaker.cpp#L32) gives a reason to stay. With an injured arm she can interpret the mural but cannot turn its stones, and Bryn has promised help. Without intervention the [stone seal](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/docs/puzzle.md) remains down beyond the wooden gate. A hound coming from the bell would have to pass that slab, the mural and the gate to reach her. The fire and tonic make a short wait plausible. Her original injury, the hound’s history and supplies for a prolonged stay remain unknown.
+
+**After opening.** The slab stays raised even on retry. The [cistern hound](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/Source/HollowVault/VaultRoutes.cpp#L331) starts about 32.8 m horizontally from [Runa](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/Source/HollowVault/VaultGameMode.cpp#L317), calculated from their placements. Its [pursuit rule](https://github.com/barnabyg/fierceRPG/blob/a2297581ff64dfd0efbead8eca9bf90c6047ae40/Source/HollowVault/VaultHound.cpp#L122) checks sight to the hero within 5.05 m of its post and orders a return when the hero moves beyond 6.30 m. This supports a territorial reading even with the passage open. A player who sees only the raised slab might instead expect a chase all the way to camp.
+
+**Test the explanation.** Leave the wooden gate open, raise the seal, draw the living hound into pursuit and retreat past the mural to the fire. Record where it breaks off and whether the turn is visible. Ask afterwards what keeps Runa safe. If retreat looks like an abrupt reset, try claw marks around the guarded ground. Keep the hound dangerous on re-entry. No extra barrier is warranted on present evidence.
+
 ## Cleared comparison summary
 
 Original summary for cross-game use from public sources only. The shared check is what the player can know before paying and what remains at the next common stop. Here a visible landmark, an aimed interaction and a price list are three different opportunities to learn. A working transaction proves little about the first two. Current camera visibility and unprompted recognition still require live evidence.
