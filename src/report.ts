@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readJson } from "./json.ts";
 import { z } from "zod";
 
 export const text = z.string().trim().min(1);
@@ -106,7 +106,6 @@ export function report(input: unknown, annotations?: unknown) {
 if (import.meta.main) {
 	const [file, notes] = process.argv.slice(2);
 	if (!file) throw new Error("Supply evidence.json and optionally notes.json");
-	const read = (path: string): unknown =>
-		JSON.parse(readFileSync(path, "utf8"));
-	console.log(report(read(file), notes ? read(notes) : undefined));
+
+	console.log(report(readJson(file), notes ? readJson(notes) : undefined));
 }

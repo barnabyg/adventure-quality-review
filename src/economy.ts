@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readJson } from "./json.ts";
 import { z } from "zod";
 import {
 	type Evidence,
@@ -152,9 +152,8 @@ export function economyReport(input: unknown, companion?: unknown) {
 if (import.meta.main) {
 	const [file, companion] = process.argv.slice(2);
 	if (!file) throw new Error("Supply evidence.json and optionally trade.json");
-	const read = (path: string): unknown =>
-		JSON.parse(readFileSync(path, "utf8"));
+
 	console.log(
-		economyReport(read(file), companion ? read(companion) : undefined),
+		economyReport(readJson(file), companion ? readJson(companion) : undefined),
 	);
 }

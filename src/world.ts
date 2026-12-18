@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readJson } from "./json.ts";
 import { z } from "zod";
 import { report } from "./report.ts";
 
@@ -136,5 +136,5 @@ export function worldReport(input: unknown) {
 if (import.meta.main) {
 	const file = process.argv[2];
 	if (!file) throw new Error("Supply a world scenario JSON file");
-	console.log(worldReport(JSON.parse(readFileSync(file, "utf8"))));
+	console.log(worldReport(readJson(file)));
 }

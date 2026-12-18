@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readJson } from "./json.ts";
 import { z } from "zod";
 import { prepareEconomy } from "./economy.ts";
 import { checkIdentity, missingSources, identity, text } from "./report.ts";
@@ -123,9 +123,12 @@ if (import.meta.main) {
 	const [file, plan, trade] = process.argv.slice(2);
 	if (!file || !plan)
 		throw new Error("Supply evidence.json risk.json [trade.json]");
-	const read = (path: string): unknown =>
-		JSON.parse(readFileSync(path === "-" ? 0 : path, "utf8"));
+
 	console.log(
-		riskReport(read(file), read(plan), trade ? read(trade) : undefined),
+		riskReport(
+			readJson(file === "-" ? 0 : file),
+			readJson(plan),
+			trade ? readJson(trade) : undefined,
+		),
 	);
 }
