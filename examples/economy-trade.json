@@ -1,0 +1,62 @@
+{
+	"title": "Tide levy",
+	"revision": "1",
+	"scope": "trade",
+	"sources": ["Tide levy § market"],
+	"unit": "marks",
+	"assumptions": "Carry cash and gear between stops. Each offer sells once per visit. Purchases are final. All salvage contracts are exhausted.",
+	"runs": [
+		{ "name": "Saver", "cash": 100, "owned": [], "buy": ["dock", "office"] },
+		{
+			"name": "Frequent spender",
+			"cash": 100,
+			"owned": [],
+			"buy": ["clinic", "dock", "office"]
+		},
+		{
+			"name": "Broke",
+			"cash": 0,
+			"owned": [],
+			"buy": ["clinic", "dock", "office"]
+		},
+		{
+			"name": "Veteran",
+			"cash": 100,
+			"owned": ["pump"],
+			"buy": ["clinic", "dock", "office"]
+		}
+	],
+	"offers": [
+		{
+			"id": "clinic",
+			"when": "dawn",
+			"item": "bandages",
+			"price": 10,
+			"stock": true,
+			"reachable": true,
+			"eligible": true,
+			"unique": false
+		},
+		{
+			"id": "dock",
+			"when": "noon",
+			"item": "pump",
+			"price": 40,
+			"stock": true,
+			"reachable": true,
+			"eligible": true,
+			"unique": true
+		},
+		{
+			"id": "office",
+			"when": "dusk",
+			"item": "berth",
+			"price": 40,
+			"stock": true,
+			"reachable": true,
+			"eligible": true,
+			"unique": true
+		}
+	],
+	"fee": { "name": "ferry", "price": 20, "recovery": null }
+}
