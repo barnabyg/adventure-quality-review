@@ -22,6 +22,12 @@ const facts = {
 	],
 };
 const plan = {
+	cases: [
+		{ raidDefeat: true, returnDefeat: true },
+		{ raidDefeat: false, returnDefeat: false },
+		{ raidDefeat: false, returnDefeat: true },
+		{ raidDefeat: false, returnDefeat: false },
+	],
 	title: "Watch",
 	revision: "2",
 	sources: ["pier"],
@@ -45,6 +51,7 @@ test("key changes access, becomes redundant or protects the return", () => {
 	const keys = riskReport(facts, {
 		...plan,
 		mode: "keys",
+		ownedAlreadyKnows: false,
 		bypass: "Fish through grille",
 	});
 	assert.match(
@@ -102,4 +109,24 @@ test("compare bypass and retained coins against the same stock", () => {
 		result,
 		/Walk · 0 marks[\s\S]*Unaffordable[\s\S]*Victory · 6 marks[\s\S]*Bought Bandage · balance 1 marks/,
 	);
+});
+
+import watch from "../examples/risk.json" with { type: "json" };
+import keys from "../examples/risk-keys.json" with { type: "json" };
+test("a courier who read the owned key learns nothing from another copy", () => {
+	const result =
+		riskReport(watch, keys).split("### Owned")[1]?.split("### Return")[0] ?? "";
+	assert.match(result, /Hook through grille .*learned 0.4/);
+});
+
+test("matched cases can move raid and pursuit defeats independently", () => {
+	const result = riskReport(watch, {
+		...keys,
+		cases: [
+			{ raidDefeat: false, returnDefeat: false },
+			{ raidDefeat: true, returnDefeat: true },
+		],
+	});
+	assert.match(result, /Raid .*survive 1.2 .*failed 1 .seeds 1./);
+	assert.match(result, /Walk past .*downstream 2 exposed, 1 failed/);
 });

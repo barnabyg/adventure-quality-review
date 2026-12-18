@@ -14,5 +14,23 @@
 	],
 	"policy": "Walk past or break the seal and take both prizes on victory. Ignore the basket, attempt the test strike. Assume no intervening danger.",
 	"settle": "proof obtained",
-	"knowledge": "the case contents"
+	"knowledge": "the case contents",
+	"cases": [
+		{
+			"raidDefeat": true,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		}
+	]
 }

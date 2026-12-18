@@ -7,5 +7,24 @@
 	"policy": "Try the gate once, then go home even if denied. Use a key whenever possible. The hook always retrieves the ring safely.",
 	"knowledge": "the founder's name",
 	"settle": "home after the return crossing",
-	"bypass": "Hook through grille"
+	"bypass": "Hook through grille",
+	"ownedAlreadyKnows": true,
+	"cases": [
+		{
+			"raidDefeat": true,
+			"returnDefeat": true
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": true
+		},
+		{
+			"raidDefeat": false,
+			"returnDefeat": false
+		}
+	]
 }

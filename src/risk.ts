@@ -4,7 +4,12 @@ import { economyReport } from "./economy.ts";
 import type { Evidence } from "./report.ts";
 
 const text = z.string().trim().min(1);
+const replay = z.strictObject({
+	raidDefeat: z.boolean(),
+	returnDefeat: z.boolean(),
+});
 const common = {
+	cases: z.array(replay).min(1),
 	title: text,
 	revision: text,
 	sources: z.array(text).min(1),
@@ -15,7 +20,12 @@ const common = {
 };
 const scenario = z.discriminatedUnion("mode", [
 	z.strictObject({ ...common, mode: z.literal("passage") }),
-	z.strictObject({ ...common, mode: z.literal("keys"), bypass: text }),
+	z.strictObject({
+		...common,
+		mode: z.literal("keys"),
+		bypass: text,
+		ownedAlreadyKnows: z.boolean(),
+	}),
 ]);
 
 const variants = {
@@ -28,12 +38,13 @@ const variants = {
 		"Passage is free. Taking the haul can cost access without opening another route.",
 };
 type Variant = keyof typeof variants;
-const seeds = [0, 1, 2, 3];
 
 function compare(
 	variant: Variant,
 	tactic: "walk" | "raid" | "bypass",
 	label: string,
+	alreadyKnows: boolean,
+	replays: z.infer<typeof replay>[],
 ) {
 	let spent = 0,
 		retained = 0,
@@ -42,20 +53,20 @@ function compare(
 		exposed = 0,
 		downstream = 0;
 	const failures: number[] = [];
-	for (const seed of seeds) {
+	for (const [seed, outcome] of replays.entries()) {
 		if (tactic === "raid") {
 			spent++;
-			if (seed === 0) {
+			if (outcome.raidDefeat) {
 				failures.push(seed);
 				continue;
 			}
 		}
 		const collected = tactic !== "walk";
-		if (collected) learned++;
+		if (collected && !alreadyKnows) learned++;
 		if (variant !== "Locked" || collected) access++;
 		if (variant === "Return" && !collected) {
 			exposed++;
-			if (seed % 2 === 0) {
+			if (outcome.returnDefeat) {
 				downstream++;
 				failures.push(seed);
 				continue;
@@ -63,7 +74,7 @@ function compare(
 		}
 		if (collected && variant !== "Owned") retained++;
 	}
-	const n = seeds.length;
+	const n = replays.length;
 	return `- ${label} · survive ${n - failures.length}/${n} · failed ${failures.length} (seeds ${failures.join(", ") || "none"}) · spent ${spent} supplies · access ${access}/${n} · learned ${learned}/${n} · retained ${retained}/${n} · downstream ${exposed} exposed, ${downstream} failed`;
 }
 
@@ -89,20 +100,22 @@ export function riskReport(
 		base,
 		"## Simulated risk · hypothetical stress cases only",
 		`Sources · ${plan.sources.join(", ")}. Retained counts runs keeping the whole new haul from ${plan.rewards.join(", ")}. No resale assumed.`,
-		`Matched start above plus one abstract supply each. Policy · ${plan.policy} Stop at ${plan.settle} or first defeat. Learned counts discovering ${plan.knowledge} on collection.`,
-		"Replay seeds 0–3 on each route. Raid spends one supply even on defeat (seed 0). Walking skips the haul. Unprotected return in the Return variant fails on 0 and 2. Defeat loses the haul. Survival means avoiding defeat. Counts include every attempt and imply no game probabilities.",
+		`Matched start above plus one abstract supply each. Policy · ${plan.policy} Stop at ${plan.settle} or first defeat. Learned counts first discovering ${plan.knowledge} on collection.`,
+		"Replay each plan case on every route using its zero-based index as seed. Raid spends one supply even on defeat. Walking skips the haul. Defeat loses the haul. Survival means avoiding defeat. Counts include every attempt and imply no game probabilities.",
 		"Unknown · actual combat, relationships, later costs, bargaining, stealth and retreat.",
 	];
 	const cases: Variant[] =
 		plan.mode === "keys" ? ["Locked", "Open", "Owned", "Return"] : ["Passage"];
 	for (const variant of cases) {
+		const known =
+			plan.mode === "keys" && variant === "Owned" && plan.ownedAlreadyKnows;
 		lines.push(
-			`### ${variant}`,
-			compare(variant, "walk", "Walk past"),
-			compare(variant, "raid", "Raid"),
+			`### ${variant} · ${known ? "Already knows" : "Has yet to discover"} ${plan.knowledge}`,
+			compare(variant, "walk", "Walk past", known, plan.cases),
+			compare(variant, "raid", "Raid", known, plan.cases),
 		);
 		if (plan.mode === "keys")
-			lines.push(compare(variant, "bypass", plan.bypass));
+			lines.push(compare(variant, "bypass", plan.bypass, known, plan.cases));
 		lines.push(`Editorial · ${variants[variant]}`);
 	}
 	lines.push(
