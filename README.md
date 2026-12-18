@@ -14,6 +14,8 @@ The handbook gives twelve ways to examine an adventure. Use the ones that matter
 
 Read [Night Shift](examples/night-shift.md) through the player material. Use the handbook to trace two routes before opening the designer notes. What does each worker teach you about the danger? Check your assumptions against the notes, recommend one change and write a retest. Then compare with the [manual review and first-edition assessment](examples/night-shift-review.md).
 
+Use the [paper benchmarks](benchmarks/README.md) to assess a finished report against separate expectations.
+
 ## Use with Codex
 
 The [skill directory](skills/adventure-review) includes the complete handbook. From the root of a clone, install a local copy with PowerShell 7. This stops if a copy already exists.
