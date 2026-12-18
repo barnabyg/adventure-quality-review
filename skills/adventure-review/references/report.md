@@ -20,6 +20,15 @@ Supported means the inspected evidence serves the stated purpose. Unknown means 
 
 Use the [worksheet](narrative-depth.md). Record the total size and unit, then the shortest successful, ordinary and thorough routes. Mark estimated or unknown lengths. Count principal characters, distinct revelations, consequential decisions and endings. Name the first overload or gap, or explain why the story fits. Show which facts survive skipping optional material, what you would change and how to recheck the shortest route and one alternative.
 
+### Memory and progress
+
+For a decision that depends on earlier information, add a row for each route that changes the judgement. Use the [memory and progress check](handbook.md#memory-and-progress). Mark unobserved understanding unknown. State what a player can check after returning, whether the job is complete and whether they can actually leave here.
+
+| Route and decision | Evidence available / encountered / presented by when | Recoverable after interruption | Inference demonstrated before choice | Later recall or prompted recognition | Remaining choice |
+| --- | --- | --- | --- | --- | --- |
+
+Name the smallest useful aid, the surprise or choice it must preserve and the route on which it might reveal too much. Compare with the same decision without that aid.
+
 ## Findings in priority order
 
 Use a persistent local identifier such as CRE-003/01. Keep it across revisions. Combine symptoms with one cause.

@@ -60,6 +60,27 @@ Nearby enemies are a question. Evidence of an open route, hostile intent, opport
 
 Give each principal actor a want, a mistaken belief or limit, and a next action. Remove the quest giver's instructions. Can a player still explain why action matters now? Trace each major reveal back to something witnessed earlier and forward to a changed decision or interpretation. If the twist changes nothing, move it earlier and let someone act on it.
 
+### Memory and progress
+
+Use INF-001 for access to knowledge, NAR-001 for connecting it to motives and AGY-001 for the choice left to the player. A reviewer can reread the whole design. Someone moving between rooms may remember only their immediate task.
+
+1. **Stop before leaving.** From what the player can consult now, identify the promised job, which requirements count together or as alternatives, what is secured and what remains. Separate seeing something from acquiring it. Check whether leaving would fulfil the job, whether an exit is accessible here and what leaving would forfeit. A completed job promises no safe route out. If a choice replaces a goal, retire misleading instructions. Keep hidden goals hidden.
+2. **Interrupt an ordinary route.** Skip an optional conversation, cross a fight or a detour, then return after a break. Set aside the transcript and author notes. Use only aids the player can actually reach, such as a marked map, an in-world reminder, a table handout or a journal. Record the effort to recover a fact and whether the player can still act on it. Repeat with the shortest success and an investigative detour. A simulated interruption tests access. It cannot measure human forgetting.
+3. **Check the inference.** Record what was available, encountered, actually presented before commitment, recoverable later and understood. Credit understanding from a reasoned explanation or a decision with a stated reason. Keep a lucky click, later retelling and recognition after prompting distinct. A model can connect distant facts or lose a fact it previously used. Neither result predicts a person's recall.
+4. **Choose the least help that works.** For a short errand, a changed prop or one sentence of progress may suffice. For a longer investigation, keep facts and their sources available and surface a supported conclusion when the last necessary observation arrives. If deduction is the intended puzzle, keep the evidence together and make interpretation optional until the player commits. Never disclose the hidden answer just because the author knows it.
+
+**Worked example.** A courier is asked to recover either a deed or a family ring. Seeing the ring leaves the job open. Securing the deed completes it even if the ring stays lost. On returning from combat the courier should be able to check this without walking back to the exit.
+
+| Level of help | What the courier learns | Boundary |
+| --- | --- | --- |
+| Observation | A signed order predates the break-in. The buyer had already offered half price. | Retain dates and sources. These facts alone leave room for coincidence. |
+| Revelation | An instruction to drive the owner out so the buyer can pay half links the raid to the sale. | Surface that motive only once evidence supports it. An equivalent confession can suffice. |
+| Solution | Visit a particular clerk and hand over the order. | Leave the response to the player unless the job explicitly teaches this procedure. |
+
+Replay the order and offer in both sequences, remove one, then substitute the confession. Check for premature certainty, repeated notices and a missed opportunity if a witness has gone. Compare one change at a time. For example, first add only the progress reminder and verify a player leaving with unrelated coins gets no assurance. Then test the earned inference while keeping the courier free to leave with the deed alone.
+
+**Why check both?** In [Bramblecote](https://github.com/barnabyg/dungeonOne/issues/663#issuecomment-7847406139) the owner reported difficulty checking progress and doubted they would connect the plot without prior knowledge. In a separate blind run a player explained the forced sale, then later treated the buyer as potentially legitimate. The design hypothesis is that persistent evidence may help. Neither observation proves that assistance works.
+
 ### INF-001 · Information before commitment
 
 For every irreversible decision list the clues available **before** it. Distinguish a clue's existence from its visibility, comprehensibility and timing. Remove an easily missed source and check for another way to reason or recover. Three clues behind the same locked door share a single point of failure.
