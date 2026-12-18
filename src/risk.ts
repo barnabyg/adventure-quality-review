@@ -1,17 +1,14 @@
 import { readFileSync } from "node:fs";
 import { z } from "zod";
-import { economyReport } from "./economy.ts";
-import type { Evidence } from "./report.ts";
-
-const text = z.string().trim().min(1);
+import { prepareEconomy } from "./economy.ts";
+import { checkIdentity, missingSources, identity, text } from "./report.ts";
 const replay = z.strictObject({
 	raidDefeat: z.boolean(),
 	returnDefeat: z.boolean(),
 });
 const common = {
 	cases: z.array(replay).min(1),
-	title: text,
-	revision: text,
+	...identity,
 	sources: z.array(text).min(1),
 	rewards: z.array(text).min(1),
 	policy: text,
@@ -83,17 +80,13 @@ export function riskReport(
 	companion: unknown,
 	trade?: unknown,
 ) {
-	const base = economyReport(input, trade);
-	const data = input as Evidence;
+	const { base, data } = prepareEconomy(input, trade);
 	const plan = scenario.parse(companion);
-	if (plan.title !== data.title || plan.revision !== data.revision)
-		throw new Error("Check risk title and revision.");
-	const missing = plan.sources.filter(
-		(source) => !data.evidence.some((f) => f.source === source),
-	);
-	for (const source of plan.rewards)
-		if (!data.evidence.some((f) => f.source === source && f.kind === "reward"))
-			missing.push(source);
+	checkIdentity(data, plan, "risk");
+	const missing = [
+		...missingSources(data, plan.sources),
+		...missingSources(data, plan.rewards, "reward"),
+	];
 	if (missing.length)
 		return `${base}\n\nUnknown · supply ${missing.join(", ")}`;
 	const lines = [

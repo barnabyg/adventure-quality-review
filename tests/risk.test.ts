@@ -78,7 +78,16 @@ test("missing loot evidence withholds predictions and stale plans fail", () => {
 
 test("compare bypass and retained coins against the same stock", () => {
 	const result = riskReport(
-		{ ...facts, capabilities: ["module", "economy"] },
+		{
+			...facts,
+			title: " Watch ",
+			revision: " 2 ",
+			evidence: facts.evidence.map((f) => ({
+				...f,
+				source: ` ${f.source} `,
+			})),
+			capabilities: ["module", " economy "],
+		},
 		plan,
 		{
 			title: "Watch",
@@ -105,6 +114,7 @@ test("compare bypass and retained coins against the same stock", () => {
 			],
 		},
 	);
+	assert.match(result, /Simulated risk/);
 	assert.match(
 		result,
 		/Walk · 0 marks[\s\S]*Unaffordable[\s\S]*Victory · 6 marks[\s\S]*Bought Bandage · balance 1 marks/,

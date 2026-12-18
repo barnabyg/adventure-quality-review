@@ -1,10 +1,15 @@
 import { readFileSync } from "node:fs";
 import { z } from "zod";
-import { type Evidence, report } from "./report.ts";
-
-const text = z.string().trim().min(1);
+import {
+	type Evidence,
+	checkIdentity,
+	missingSources,
+	identity,
+	text,
+	prepareReport,
+} from "./report.ts";
 const money = z.int().nonnegative();
-const identity = { title: text, revision: text };
+
 const trade = z.strictObject({
 	...identity,
 	scope: z.literal("trade"),
@@ -115,13 +120,10 @@ export function purchasingPower(input: Evidence, companion?: unknown) {
 			}),
 		])
 		.parse(companion);
-	if (data.title !== input.title || data.revision !== input.revision)
-		throw new Error("Check economy title and revision.");
+	checkIdentity(input, data, "economy");
 	if (data.scope === "outside")
 		return `${heading} · Outside scope · ${data.reason}`;
-	const missing = data.sources.filter(
-		(source) => !input.evidence.some((fact) => fact.source === source),
-	);
+	const missing = missingSources(input, data.sources);
 	if (!input.capabilities.includes("economy"))
 		missing.push("economy capability");
 	if (missing.length)
@@ -140,10 +142,12 @@ export function purchasingPower(input: Evidence, companion?: unknown) {
 		"Editorial retest · Replay a disputed purchase and its bypass from the same purse. Check later access, retained gear and remaining income.",
 	].join("\n\n");
 }
+export function prepareEconomy(input: unknown, companion?: unknown) {
+	const { data, base } = prepareReport(input);
+	return { data, base: [base, purchasingPower(data, companion)].join("\n\n") };
+}
 export function economyReport(input: unknown, companion?: unknown) {
-	return [report(input), purchasingPower(input as Evidence, companion)].join(
-		"\n\n",
-	);
+	return prepareEconomy(input, companion).base;
 }
 if (import.meta.main) {
 	const [file, companion] = process.argv.slice(2);
