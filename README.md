@@ -4,7 +4,7 @@ A design handbook and Codex skill for reviewing adventures in tabletop games, te
 
 **[Read the handbook](skills/adventure-review/references/handbook.md)** · [Try a worked review](skills/adventure-review/references/ferry.md) · [Use the report template](skills/adventure-review/references/report.md)
 
-[Repeat the installed skill trial](validation/skill.md) with The Last Ferry.
+[Compare both games and repeat the review](validation/README.md) · [Try the installed skill](validation/skill.md) · [Run a structured report](evidence.md)
 
 ## A five-minute review
 
@@ -38,4 +38,8 @@ Start a new Codex session in the game project and point it at the material you w
 
 > Use $adventure-review to design a reason for the ferryman to stay during the flood. Keep the ending and the budget fixed.
 
-This edition supports editorial review and interpretation of supplied play evidence. It includes no game adapters or automated simulations. Keep engine-specific extraction in the game project. Compare reports against player feedback before introducing automated gates.
+## Go beyond the paper review
+
+The optional tools check [movement and cue timing](examples/world.md), compare [matched risks](examples/risk.md) and trace [purchasing power](examples/economy.md). Game projects own their adapters. See the [text export](integrations/text.md) and [visual export](integrations/visual.md) for reproduction steps.
+
+The [Cinder Mint](playtests/text.md) and [Hollow Vault](playtests/visual.md) playtest plans await fresh players. Keep editorial recommendations advisory.
