@@ -20,4 +20,3 @@ The exporter reads authored material, instructions and test source only. The rep
 - **Priority.** The first pilot isolated the seal. The calibrated review puts ENG-001/01 first because hearing the six could change the meaning of both endings. The export supports that distinction. It supplies no new evidence of actual player reactions or combat odds. No material disagreement on comparable evidence.
 
 Keep the generated evidence and notes in the game checkout. The report reproduces an editorial reading, with no live play or player records.
-
