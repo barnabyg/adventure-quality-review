@@ -4,7 +4,7 @@ A good starting question for a designer is *What do I hope someone will tell a f
 
 ## Start with a promise
 
-Write one sentence describing the audience, the experience and a constraint. For example, “A first-time player should feel clever for rescuing a stranger without fighting, even if they miss the optional journal.” Name a failure signal. If every tester wins by exhausting the interaction list and nobody can explain the rescue, the design needs another look.
+Write one sentence describing the audience, the experience and a constraint. For example, “A first-time player should feel clever for rescuing a stranger without fighting, even if they miss the optional journal.” Name a failure signal. If exhausting the interaction list gives the same rescue as deduction at no extra cost, the design needs another look.
 
 Choose a review depth appropriate to the material.
 
@@ -68,14 +68,14 @@ Test the medium. In prose, reveal the relevant fact before the action prompt. In
 
 Select the experiences that suit the promise. Design the player contribution as carefully as the event.
 
-| Experience | Design move | Playtest signal to look for |
+| Experience | Design move | Check on the route |
 | --- | --- | --- |
-| Surprise | Establish an expectation, then reverse it fairly | A player reinterprets an earlier clue |
-| Humour | Let a character pursue an absurd but consistent priority | A player chooses to revisit or retell the exchange |
-| Ingenuity | Supply facts that can be combined in a new way | A player predicts the result before acting |
-| Attachment | Let someone respond to a small kindness later | A player voluntarily incurs a cost for them |
-| Wonder | Offer a striking discovery with room to investigate | A player pauses to explore beyond the objective |
-| Mastery | Reuse a learned skill under changed conditions | A player adapts without another tutorial |
+| Surprise | Establish an expectation, then reverse it fairly | Does an earlier clue support the new reading? |
+| Humour | Let a character pursue an absurd but consistent priority | Does the priority disrupt a familiar exchange? |
+| Ingenuity | Supply facts that can be combined in a new way | Do the clues precede the decision? |
+| Attachment | Let someone respond to a small kindness later | Does the later response depend on the kindness? |
+| Wonder | Offer a striking discovery with room to investigate | Can a detour reveal more? |
+| Mastery | Reuse a learned skill under changed conditions | Does the earlier lesson still help? |
 
 For comparison within one design, mark an intended opportunity **0** if absent on the route, **1** if present but easy to miss or automatic, **2** if clearly set up with a meaningful payoff, **3** if it also changes later play or interpretation. Cite the beat. Use unknown when coverage is missing. A perfect one-line joke may need no lasting consequence. Never sum these marks into a fun score or treat a behaviour as proof of a feeling.
 
@@ -132,6 +132,8 @@ To finish on paper, name the revision and the evidence you saw. Mark each select
 
 For longer reviews use the [report](report.md) to prioritise decisions.
 
-In a fresh playtest, observe before explaining. At a natural pause ask “What do you expect will happen?” Afterwards ask what stood out, where attention drifted, what felt unfair, when the player felt clever and what they would try next. Record spontaneous recollections separately from prompted replies. Compare with your predictions, including misses. Revise a criterion if it repeatedly condemns experiences the intended players value.
+Write a prediction and a counterexample before changing the scene on paper. Change one detail, label the variant and trace both versions from the same state. Include failure or refusal. Check the protected choice on a neighbouring route. A warning moved earlier can establish an opportunity to notice. Whether anyone understood it remains unknown.
+
+If owner feedback or play records are supplied, compare them with the original prediction. Keep impressions, spontaneous remarks, prompted replies and actions separate. Record any mismatch in route or revision. A miss can change priorities even when the cause is uncertain. Narrow a criterion that overstates the evidence and rerun the same cases. Finish with an advisory decision using what is available.
 
 [Worked example — The Last Ferry](ferry.md)

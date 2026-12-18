@@ -1,6 +1,6 @@
 # Night train · Camera A and B
 
-Review whether newcomers can choose between boarding and searching the platform. Compare the two camera plans and propose a playtest.
+Review whether newcomers can choose between boarding and searching the platform. Compare the two camera plans and check both options on paper.
 
 Both builds start facing a lit ticket punch. Pressing it immediately boards the train and deletes the platform from play. No confirmation. A placard reads “Punch to depart. No return.” No other instructions appear.
 

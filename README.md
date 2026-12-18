@@ -34,7 +34,7 @@ Copy-Item -Recurse -LiteralPath ./skills/adventure-review -Destination $target
 
 Start a new Codex session in the game project and point it at the material you want reviewed.
 
-> Use $adventure-review on the attached map and scene notes. Trace the rescue and escape routes. Report the two most consequential problems and what a playtest would settle.
+> Use $adventure-review on the attached map and scene notes. Trace the rescue and escape routes. Report the two most consequential problems and how to check each fix on the map.
 
 > Use $adventure-review to design a reason for the ferryman to stay during the flood. Keep the ending and the budget fixed.
 
@@ -42,4 +42,4 @@ Start a new Codex session in the game project and point it at the material you w
 
 The optional tools check [movement and cue timing](examples/world.md), compare [matched risks](examples/risk.md) and trace [purchasing power](examples/economy.md). Game projects own their adapters. See the [text export](integrations/text.md) and [visual export](integrations/visual.md) for reproduction steps.
 
-The [Cinder Mint](playtests/text.md) and [Hollow Vault](playtests/visual.md) playtest plans await fresh players. Keep editorial recommendations advisory.
+Compare a proposed hearing interruption in [Cinder Mint](validation/text.md) with a bridge ward in [The Hollow Vault](validation/visual.md). Both reviews use existing evidence and a controlled rewrite. They show which choices survive the change. Actual player reactions remain unknown.

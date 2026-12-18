@@ -27,7 +27,7 @@ Replace the direct stare in A with the scan beam stopping at a solid screen arou
 
 - **CRE-003 and INF-001 · Supported for the courier.** B makes the anomaly visible before commitment, C lets players investigate and E explains detection through cloth. If the cuff could only be inspected after crossing, the explanation would still hold but the clue would come too late.
 - **AGY-001 · Supported.** Both routes reach the street but only one lets the player announce the result. Protect that small payoff.
-- **ENG-001 · Unknown for actual player response.** First test whether new players link the glint to the bow. Pause at B before mentioning the cuff and ask what they expect to happen next. Record spontaneous explanations separately from replies. At D ask how they chose. A lucky inspection alone cannot establish deduction.
+- **ENG-001 · Unknown for actual player response.** Remove the glint at B on paper. The bow still marks an exception, but the clue pointing specifically to the cuff disappears. Inspection still finds the seal. A lucky inspection alone cannot establish deduction.
 - **ECO-001 · Outside scope.** Neither route involves exchange.
 
 ## Stage 1 check · issue #2

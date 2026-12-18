@@ -129,7 +129,7 @@ export function worldReport(input: unknown) {
 					: "Concern · Warning cannot be perceived";
 	lines.push(
 		`INF-001/01 · ${timing}. A missed warning may strand a player unless another cue exists. Make the consequence clear on approach even if that gives away a surprise.`,
-		"Retest without hints. Before commitment ask what remains reachable. Actual noticing is unverified.",
+		"Retest the approach. Check for a perceptible warning before commitment and compare route access before and after the action. Actual noticing is unverified.",
 	);
 	return lines.join("\n\n");
 }

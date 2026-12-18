@@ -49,6 +49,10 @@ test("the warning must be perceptible strictly before commitment", () => {
 	const timing = (shown: number, perceptible?: boolean) =>
 		worldReport({ ...plan, cue: { ...plan.cue, shown, perceptible } });
 	assert.match(worldReport(plan), /INF-001.*Concern.*late/);
+	assert.match(
+		worldReport(plan),
+		/Retest.*warning.*before commitment.*access before and after.*noticing is unverified/,
+	);
 	assert.match(timing(2, true), /INF-001.*Concern/);
 	assert.match(timing(1, true), /INF-001.*Supported/);
 	assert.match(timing(1, false), /INF-001.*Concern/);
