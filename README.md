@@ -1,0 +1,31 @@
+# Adventure Quality Review
+
+A design handbook and Codex skill for reviewing adventures in tabletop games, text adventures and visual RPGs. Start with a pitch, a map, a playable build or a transcript. No engine integration required.
+
+**[Read the handbook](skills/adventure-review/references/handbook.md)** · [Try a worked review](skills/adventure-review/references/ferry.md) · [Use the report template](skills/adventure-review/references/report.md)
+
+## A five-minute review
+
+Pick a dangerous detour. What can a player see before committing? What happens if they walk away? Suppose they already own the prize. Does the detour still have a purpose? The answers often reveal a missing clue, an accidental shortcut or a deliberate opportunity for a clever player.
+
+The handbook gives twelve ways to examine an adventure. Use the ones that matter to the intended experience. A quiet mystery can succeed without combat, jokes or repeat play.
+
+## Use with Codex
+
+The [skill directory](skills/adventure-review) includes the complete handbook. From the root of a clone, install a local copy with PowerShell 7. This stops if a copy already exists.
+
+```powershell
+$root = $env:CODEX_HOME ?? "$HOME/.codex"
+$target = Join-Path $root 'skills/adventure-review'
+if (Test-Path -LiteralPath $target) { throw "Review the existing installation at $target before replacing it." }
+New-Item -ItemType Directory -Force -Path (Split-Path $target) | Out-Null
+Copy-Item -Recurse -LiteralPath ./skills/adventure-review -Destination $target
+```
+
+Start a new Codex session in the game project and point it at the material you want reviewed.
+
+> Use $adventure-review on the attached map and scene notes. Trace the rescue and escape routes. Report the two most consequential problems and what a playtest would settle.
+
+> Use $adventure-review to design a reason for the ferryman to stay during the flood. Keep the ending and the budget fixed.
+
+This edition supports editorial review and interpretation of supplied play evidence. It includes no game adapters or automated simulations. Keep engine-specific extraction in the game project. Compare reports against player feedback before introducing automated gates.

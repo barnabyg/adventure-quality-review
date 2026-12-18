@@ -1,0 +1,116 @@
+# Adventure design and review handbook
+
+A good starting question for a designer is *What do I hope someone will tell a friend after playing?* For a reviewer it is *What must the player notice, decide and do for that story to happen?*
+
+## Start with a promise
+
+Write one sentence describing the audience, the experience and a constraint. For example, “A first-time player should feel clever for rescuing a stranger without fighting, even if they miss the optional journal.” Name a failure signal. If every tester wins by exhausting the interaction list and nobody can explain the rescue, the design needs another look.
+
+Choose a review depth appropriate to the material.
+
+| Material | Useful decision | Evidence still needed |
+| --- | --- | --- |
+| Pitch and cast | Is there a motive, pressure and a decision worth exploring? | Spatial feasibility and actual pacing |
+| Map and scene plan | Can actors coexist and players discover the intended options? | What the presentation communicates |
+| Playable build | Do cues, actions and consequences agree? | How other players interpret them |
+| Play records | Where do expectations and outcomes diverge? | Whether the pattern holds for other audiences |
+
+### Make a route sheet
+
+Sketch places and connections, including who can pass, what carries through them and how that changes. Add actors, motives, resources, obstacles and consequences. A location can be a conversation or a stretch of open ground. Use the game's own units.
+
+For each meaningful beat record what the player **knows → expects → can choose → risks → gains → changes**. Mark the source for each claim. Follow an ordinary first visit, then change one assumption. Try a cautious player, an indiscriminate player, a returning expert or someone who missed a clue. On a linear route compare interpretations or tactics. Stop where the evidence ends.
+
+Review once from the player's perspective, then again with the full design. A secret can explain the world to the author while leaving the player convinced the game is broken.
+
+## Check the world
+
+### CRE-003 · Coexistence
+
+Freeze the player outside. Reconstruct a normal day before arrival and the next day without intervention. Adjust the interval for the fiction. Trace how each vulnerable inhabitant arrived, survives, obtains necessities and could leave. Check who benefits from the current arrangement. Apply the same test to valuables. Who accumulated them, protected them and failed to take them away?
+
+Draw the route a threat would actually take. Consider reach, sight, hearing, schedules, incentives and barriers. Then break the equilibrium. If the player rings a bell, opens a gate or removes a guard, who notices and what changes?
+
+Nearby enemies are a question. Evidence of an open route, hostile intent, opportunity and sustained inaction makes a stronger finding. An unexplained exception can be an excellent mystery if the player can recognise the anomaly and pursue it. A worn feeding hatch may explain a truce more effectively than a speech.
+
+### NAR-001 · Motive and payoff
+
+Give each principal actor a want, a mistaken belief or limit, and a next action. Remove the quest giver's instructions. Can a player still explain why action matters now? Trace each major reveal back to something witnessed earlier and forward to a changed decision or interpretation. If the twist changes nothing, move it earlier and let someone act on it.
+
+### INF-001 · Information before commitment
+
+For every irreversible decision list the clues available **before** it. Distinguish a clue's existence from its visibility, comprehensibility and timing. Remove an easily missed source and check for another way to reason or recover. Three clues behind the same locked door share a single point of failure.
+
+Test the medium. In prose, reveal the relevant fact before the action prompt. In a visual scene, check the approach angle, lighting and interaction distance. At a table, distinguish volunteered description from details that require a specific question.
+
+## Shape the player's experience
+
+### ENG-001 · Moments worth remembering
+
+Select the experiences that suit the promise. Design the player contribution as carefully as the event.
+
+| Experience | Design move | Playtest signal to look for |
+| --- | --- | --- |
+| Surprise | Establish an expectation, then reverse it fairly | A player reinterprets an earlier clue |
+| Humour | Let a character pursue an absurd but consistent priority | A player chooses to revisit or retell the exchange |
+| Ingenuity | Supply facts that can be combined in a new way | A player predicts the result before acting |
+| Attachment | Let someone respond to a small kindness later | A player voluntarily incurs a cost for them |
+| Wonder | Offer a striking discovery with room to investigate | A player pauses to explore beyond the objective |
+| Mastery | Reuse a learned skill under changed conditions | A player adapts without another tutorial |
+
+For comparison within one design, mark an intended opportunity **0** if absent on the route, **1** if present but easy to miss or automatic, **2** if clearly set up with a meaningful payoff, **3** if it also changes later play or interpretation. Cite the beat. Use unknown when coverage is missing. A perfect one-line joke may need no lasting consequence. Never sum these marks into a fun score or treat a behaviour as proof of a feeling.
+
+### AGY-001 · Meaningful alternatives
+
+At a fork describe why two informed players might choose differently. Carry both choices forward to a visible difference in cost, relationship, knowledge, route or ending. Converging paths can work if the journey changes. Compare deliberate play with pressing every available button. If both obtain the same best outcome by accident, check whether thought was meant to matter.
+
+### EXP-001 · Discovery and orientation
+
+From each approach, identify a landmark, a reason to deviate and a way back. Test whether the player can form and check a hypothesis about what lies beyond. Distinguish searching a promising location from sweeping every surface. Protect discoveries earned through attention.
+
+### PAC-001 · Rhythm and recovery
+
+Mark beats along each route with pressure, discovery, decision, payoff and relief. Include travel, dialogue, failed attempts and backtracking. Use elapsed time only when measured. Look for repeated demands without new information, a climax immediately followed by chores, or a breather available only on the hidden route. Try cutting one repeated beat and check whether anticipation or comprehension suffers.
+
+### CHL-001 · Fair challenge
+
+Ask what skill is being tested, how the player learns it and what feedback failure provides. Try a plausible mistake. Can the player explain it, change tactics and afford another attempt? Separate difficulty from obscurity. If guessing produces the same result as deduction, give the player a way to test a prediction before paying the full cost.
+
+### REP-001 · Return visits
+
+Apply when repeat play matters. Walk the route with foreknowledge. Which new strategy becomes possible? Check depleted rewards, remembered solutions and permanent changes. A faster route can reward learning. Repeating a solved sequence for a compulsory fee can erase that benefit.
+
+## Give success a purpose
+
+### REW-004 · Marginal reward utility
+
+Compare taking a detour with walking away from the **same state**, through the next point where consequences settle. Record likely stakes before the choice and actual outcomes afterwards.
+
+| Cost or benefit | Questions |
+| --- | --- |
+| Exposure | What can be lost on failure, including the return journey? |
+| Resources | Which limited supplies, opportunities or relationships are spent? |
+| Retained value | What survives escape, defeat, duplication or resale restrictions? |
+| Options | What new action, knowledge, shortcut or ending becomes available? |
+
+A key to an open gate has little access value. A key that lets a wounded player bypass the return fight may be the best prize in the adventure. Repeat with an alternative entry method. Reward solving the obstacle and preserve clever avoidance. Allow occasional windfalls. Question recurring cases where an informed player has no reason to accept the advertised challenge.
+
+If simulations exist, pair starting states, policies and seeds where meaningful. Report sample size, route, failure handling and differences in survival, resources and retained benefits separately. Include failed runs. Random events may diverge after choices. Never convert danger to currency without a justified exchange model.
+
+### ECO-001 · Purchasing power
+
+Give the player 100 units of local currency. Name two desirable, reachable purchases and what must be forgone to buy each. Check stock, timing, restrictions and whether the next opportunity comes before the ending. Repeat with no money and with a veteran's purse. Can a broke player recover after exhausting one-time earnings?
+
+Test supplies, upgrades, services, information, access and longer-term ambitions. A boat fare creates a choice when a dangerous free trail also exists. A fee with no remaining income can end a campaign. In a barter game perform the same comparison with favours or scarce materials.
+
+### PRO-001 · Growth over time
+
+Compare the novice, specialist and well-equipped veteran. Does the reward change what each can attempt, or just increase a number? Trace time to the next meaningful improvement for a saver and a frequent spender. Check whether one play style runs out of useful purchases or falls permanently behind. Preserve reasons to explore that money cannot replace.
+
+## Close the loop
+
+Use the [report](report.md) to prioritise decisions. Separate facts, predictions and observations. Before changing a scene, name the strongest alternative explanation and one effective feature that the fix must preserve.
+
+In a fresh playtest, observe before explaining. At a natural pause ask “What do you expect will happen?” Afterwards ask what stood out, where attention drifted, what felt unfair, when the player felt clever and what they would try next. Record spontaneous recollections separately from prompted replies. Compare with your predictions, including misses. Revise a criterion if it repeatedly condemns experiences the intended players value.
+
+[Worked example — The Last Ferry](ferry.md)

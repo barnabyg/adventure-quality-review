@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adventure Quality Review"
+  short_description: "Review adventure designs, routes and player rewards"
+  default_prompt: "Use $adventure-review to assess this adventure and recommend evidence-based improvements."
